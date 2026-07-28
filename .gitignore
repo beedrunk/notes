@@ -1,0 +1,9 @@
+# Obsidian per-device workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Local trash and operating-system files
+.trash/
+.DS_Store
+Thumbs.db
+desktop.ini
