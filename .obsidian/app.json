@@ -1,5 +1,6 @@
 {
   "vimMode": false,
   "livePreview": false,
-  "attachmentFolderPath": "attachments"
+  "attachmentFolderPath": "attachments",
+  "newLinkFormat": "relative"
 }
